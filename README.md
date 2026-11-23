@@ -4,6 +4,8 @@
 
 I got tired of digging the same scripts out of my own notes every time a disk filled up, a service died, or a cron job overlapped itself into an outage. This repo is those scripts: tested, copy-paste bash for real Linux boxes and cron jobs, each one explained line-by-line at [bashsnippets.xyz](https://bashsnippets.xyz). No login, no paywall, no newsletter wall — clone it, read it, run it.
 
+The story behind it: [From df -h to BashSnippets](https://coderlegion.com/35685/from-df-h-to-bashsnippets-traviss-linux-journey) (CoderLegion Developer Stories, Nov 2026).
+
 **Every script in this repo:**
 
 - runs `set -euo pipefail` — stops on the first error instead of marching past it
