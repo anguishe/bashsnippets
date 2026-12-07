@@ -2,6 +2,10 @@
 
 ![License: MIT](https://img.shields.io/badge/License-MIT-green.svg) ![ShellCheck: clean](https://img.shields.io/badge/ShellCheck-clean-brightgreen.svg) ![Explained at bashsnippets.xyz](https://img.shields.io/badge/explained%20at-bashsnippets.xyz-blue)
 
+<img src="assets/demo-argument-list-too-long.gif" width="560" alt="Terminal: a nightly cleanup script runs rm *.log on 36,000 files, fails with Argument list too long, still prints cleanup done and exits 0. find drop -type f -delete then clears all 36,000.">
+
+A nightly cleanup hits 36,000 files. `rm *.log` dies with "Argument list too long", deletes nothing, and the script still prints `cleanup done` and exits 0, so cron thinks it worked. `find -delete` never builds an argument list and clears all of them. Real run, recorded in a sandbox. Script: [`argument-list-too-long.sh`](scripts/argument-list-too-long.sh) · explained: https://bashsnippets.xyz/snippets/argument-list-too-long
+
 I got tired of digging the same scripts out of my own notes every time a disk filled up, a service died, or a cron job overlapped itself into an outage. This repo is those scripts: tested, copy-paste bash for real Linux boxes and cron jobs, each one explained line-by-line at [bashsnippets.xyz](https://bashsnippets.xyz). No login, no paywall, no newsletter wall — clone it, read it, run it.
 
 The story behind it: [From df -h to BashSnippets](https://coderlegion.com/35685/from-df-h-to-bashsnippets-traviss-linux-journey) (CoderLegion Developer Stories, Nov 2026).
